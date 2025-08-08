@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="shortcut icon" href="./public/img/favicon.ico" type="image/x-icon">
+    <title>Harry Potter a TailWind</title>
+  </head>
+  <body>
+
+    <!-- menu + Philosophers stone -->
+    <header class="relative bg-[url(../public/img/bg-1.avif)] h-screen bg-cover bg-center">
+      <nav class="fixed top-0 w-full z-50 flex flex-row justify-between items-center bg-black h-24">
+        
+        <div class="ml-8">
+          <img class="w-40" src="./public/img/logo-hp.png" alt="logo Harry Potter">
+        </div>
+
+        <div class="hidden lg:inline-block">
+          <ul class="flex flex-row text-xl">
+            <li class="py-1 px-2 text-white hover:bg-slate-400 hover:rounded-xl cursor-pointer">Philosophers Stone</li>
+            <li class="py-1 px-2 text-white hover:bg-slate-400 hover:rounded-xl cursor-pointer">Chamber of Secrets</li>
+            <li class="py-1 px-2 text-white hover:bg-slate-400 hover:rounded-xl cursor-pointer">Prisoner of Azkaban</li>
+          </ul>
+        </div>
+        
+        <div class="">
+          <ul class="flex flex-row text-xl space-x-1 mr-2 font-bold text-white">
+            <li class="cursor-pointer hover:rounded-b-xl hover:bg-slate-400 py-1 px-2">T-Shirts</li>
+            <li class="cursor-pointer hover:rounded-b-xl hover:bg-slate-400 py-1 px-2">Mugs</li>
+            <li class="cursor-pointer hover:rounded-b-xl hover:bg-slate-400 py-1 px-2">Books</li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="pt-40 text-center text-white">
+        <h1 class="text-4xl">Philosophers Stone</h1>
+        <p class="text-xl mt-1">Lorem ipsum dolor sit amet consectetur.</p>
+      </div>
+
+      <div class="absolute bottom-20 flex flex-col lg:flex-row lg:justify-center items-center mt-2 lg:space-x-4 w-full">
+        <button class="uppercase bg-blue-600 rounded-full w-80 h-10 text-white cursor-pointer">Objednat</button>
+        <button class="lg:mt-0 mt-2 uppercase bg-blue-900 rounded-full w-80 h-10 text-white cursor-pointer">Více informací</button>
+      </div>
+
+      
+      <div class="text-white absolute bottom-5 w-full">
+        <a href="#chamber-sekce">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-10 mx-auto animate-bounce">
+          <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 5.25 7.5 7.5 7.5-7.5m-15 6 7.5 7.5 7.5-7.5" />
+          </svg>
+        </a>
+      </div>
+      
+    </header>
+
+
+    <!-- Chamber of Secrets -->
+    <section id="chamber-sekce" class="relative bg-[url(../public/img/bg-2.jpg)] h-screen bg-cover bg-center">
+
+      <div class="pt-32 text-center text-white">
+        <h1 class="text-4xl">Chamber of Secrets</h1>
+        <p class="text-xl mt-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium, magni.</p>
+      </div>
+
+      <div class="absolute bottom-20 flex flex-col lg:flex-row lg:justify-center items-center mt-2 lg:space-x-4 w-full">
+        <button class="uppercase bg-green-700 rounded-full w-80 h-10 text-white cursor-pointer">Objednat</button>
+        <button class="lg:mt-0 mt-2 uppercase bg-green-900 rounded-full w-80 h-10 text-white cursor-pointer">Více informací</button>
+      </div>
+
+      <div class="text-white absolute bottom-5 w-full">
+        <a href="#prisoner-sekce">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-10 mx-auto animate-bounce">
+          <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 5.25 7.5 7.5 7.5-7.5m-15 6 7.5 7.5 7.5-7.5" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- The Prisoner of Azkaban -->
+    <section id="prisoner-sekce" class="relative bg-[url(../public/img/bg-3.jpg)] h-screen bg-cover bg-center">
+
+      <div class="pt-32 text-center text-white">
+        <h1 class="text-4xl">The Prisoner of Azkaban</h1>
+        <p class="text-xl mt-1">Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+      </div>
+
+      <div class="absolute bottom-20 flex flex-col lg:flex-row lg:justify-center items-center mt-2 lg:space-x-4 w-full">
+        <button class="uppercase bg-slate-400 rounded-full w-80 h-10 text-white cursor-pointer">Objednat</button>
+        <button class="lg:mt-0 mt-2 uppercase bg-slate-700 rounded-full w-80 h-10 text-white cursor-pointer">Více informací</button>
+      </div>
+    </section>
+
+    <footer class="w-full h-16 bg-black text-white flex items-center justify-center">
+      <div>
+        <p>&copy; Martin Kaška</p>
+      </div>
+    </footer>
+
+  </body>
+</html>
